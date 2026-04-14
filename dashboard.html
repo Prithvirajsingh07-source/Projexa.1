@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Admin Dashboard</h1>
+</header>
+
+<textarea id="jd"></textarea>
+
+<input type="file" id="resumes" multiple>
+
+<button onclick="analyze()">Analyze</button>
+<button onclick="downloadCSV()">Download CSV</button>
+
+<table>
+<thead>
+<tr>
+<th>Rank</th>
+<th>Name</th>
+<th>Score</th>
+<th>Skills</th>
+</tr>
+</thead>
+
+<tbody id="table"></tbody>
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>

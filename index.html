@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Resume Ranking</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<div class="logoBox">
+<img src="AI-driven resume screening logo.png" class="logo">
+<h1>AI Resume Screening & Ranking System</h1>
+</div>
+<p>Project - AI-Powered Resume Analysis</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>Job Description</h2>
+<textarea id="jd"></textarea>
+
+<h2>Upload Resumes</h2>
+<input type="file" id="resumes" multiple>
+
+<button onclick="analyze()">Analyze Candidates</button>
+</div>
+
+<div class="card">
+<h2>Candidate Ranking</h2>
+
+<table>
+<thead>
+<tr>
+<th>Rank</th>
+<th>Name</th>
+<th>ATS Score</th>
+<th>Matched Skills</th>
+</tr>
+</thead>
+
+<tbody id="table"></tbody>
+
+</table>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+<script src="auth.js"></script>
+
+</body>
+</html>
